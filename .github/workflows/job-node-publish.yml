@@ -50,6 +50,10 @@ on:
         required: false
         type: boolean
         default: false
+    secrets:
+      OPENMFP_PUBLISHER_PRIVATE_KEY:
+        description: 'GitHub App private key for publishing'
+        required: false
 
 jobs:
   publish:
